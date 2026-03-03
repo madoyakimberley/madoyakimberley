@@ -5,15 +5,15 @@
 
 ## 💼 Professional Summary
 
-Full-stack developer with hands-on experience building responsive web applications and backend systems using modern technologies.
+Full-stack developer with hands-on experience building responsive web applications using modern technologies.
 
-I specialize in writing clean, scalable, and maintainable code with a strong focus on backend logic, APIs, databases, and cloud fundamentals.
+I specialize in writing clean, scalable, and maintainable code.
 
 Currently open to:
 - Internship Opportunities
 - Junior Developer Roles
 - Freelance Web Development Projects
-- Backend/API Contracts
+
 
 ---
 
@@ -61,9 +61,8 @@ Currently open to:
 
 ## 📌 Core Strengths
 
-- Strong backend logic & problem-solving  
-- Clean and structured coding practices  
-- API development & database integration  
+- Strong coding logic & problem-solving  
+- Clean and structured coding practices   
 - Version control with Git & GitHub  
 - Self-driven, disciplined, and growth-oriented  
 
